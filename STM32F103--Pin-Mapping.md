@@ -1,6 +1,8 @@
 Below is the pin mapping for the STM32F103.
 
+
 ![](https://github.com/hackaday3D/marlin_stm32/raw/master/image/pins.png)
+
 
 Pin Name	| Mapped Pin Name
 --- | --- 
@@ -34,3 +36,9 @@ PE2	| 0xE2
 PE14	| 0xEE
 PE15	| 0xEF
 	
+the code like below<br>
+`#define X_STEP_PIN         0xDC`<br>
+`#define X_DIR_PIN          0xDB`<br>
+`#define X_ENABLE_PIN       0xC6`
+
+
