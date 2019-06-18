@@ -1,7 +1,7 @@
 ## 1.wiring <br>
 ![wiring to board](https://github.com/hackaday3D/marlin_stm32/raw/master/image/BLtouch.jpg)
 
-## 2.edit Configuration.h file:<br>
+## 2.Edit Configuration.h file:<br>
 
 ### 1)edit <br>
 `//#define BLTOUCH`<br>
